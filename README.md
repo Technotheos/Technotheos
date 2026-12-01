@@ -1,13 +1,13 @@
-## Hi, I'm Amine Harban, a 21 years old guy loving this technology since childhood, but i didn't start early though, i start coding my first websites at 16
-## but i was a multitasker, a bad one actually, so i tried to do web development, programming(python), and cyber security(which used to be hacking at that time)
-## and i just evolved over years jumping from a domain to the other, because i was obsessed or interested in all domains related to technology.
-## i just continue my studies, doing a lot of math, science and other subjects, until i took my bachelor and went to study english at university for more than 3 years as of now
-## while studying in university and even before that, i was introduced to trading, so i spent a lot of time learning how to trade and actually been in the markets
-## until i specialized at nasdaq at the 09:30-10:00 range and figure out repeated patterns extracted from 1000 days samples, it was a painful, highstakes, and beautiful experience.
-## at the same period i was also trying to do bug hunting, learning systems and security tools, that enabled me to find some bugs on some open web apps.
-## and at that period of university where i was living alone, i truly improved in many aspects and kept my curious spirit alive, even if i had commitment, and discipline issues.
-## but that will change it must change, and it will. continuing on studies and learning i also gained some knowledge in deep learning, blockchain, and languages
-## so they are not something vague for me at all, about languages i gained two certificates in korean(above basic level) and good skills in russian in top of my arabic, frensh, and english stack.
-## right now i am just studying business management at a center, nothing big actually but it's informative anyway. 
-
-# 
+## Hi, I'm Amine Harban, a 21-year-old guy who has loved technology since childhood, though I didn't start early. I started coding my first websites at 16.
+## But I was a multitasker, a bad one actually, so I tried web development, programming (Python), and cybersecurity (which used to be called hacking at that time)
+## and I just evolved over the years, jumping from one domain to another, because I was obsessed with, or interested in, everything related to technology.
+## I kept going with my studies, doing a lot of math, science, and other subjects, until I got my bachelor's and went on to study English at university, where I've been for more than 3 years now.
+## While studying at university, and even before that, I was introduced to trading, so I spent a lot of time learning how to trade and actually being in the markets,
+## until I specialized in the Nasdaq 09:30-10:00 range and found repeated patterns extracted from a sample of 1,000 days. It was a painful, high-stakes, and beautiful experience.
+## In the same period I was also trying bug hunting, learning systems and security tools, which enabled me to find some bugs in open web apps.
+## And in that period of university, living alone, I truly improved in many aspects and kept my curious spirit alive, even with commitment and discipline issues.
+## But that will change. It must change, and it will. Alongside my studies, I also gained some knowledge in deep learning, blockchain, and languages,
+## so none of them is vague to me. As for languages, I earned two certificates in Korean (above basic level) and have good skills in Russian, on top of my Arabic, French, and English.
+## I'm also a social person, and I'm disciplined where it counts.
+## Right now I'm studying business management at a center, nothing big, but it's informative anyway.
+## And I'm working on my InfiniteWorld app, turning it into a production-ready, useful product for people, while learning backend engineering, system design, web application security, low-level security, and deep learning from time to time.
