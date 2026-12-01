@@ -1,5 +1,5 @@
 ## Hi, I'm Amine Harban, a 21-year-old guy who has loved technology since childhood, though I didn't start early. I started coding my first websites at 16.
-## But I was a multitasker, a bad one actually, so I tried web development, programming (Python), and cybersecurity (which used to be called hacking at that time)
+## But I was a multitasker, a bad one actually, so I tried web development, programming (Python), and cybersecurity (which used to be hacking at that time)
 ## and I just evolved over the years, jumping from one domain to another, because I was obsessed with, or interested in, everything related to technology.
 ## I kept going with my studies, doing a lot of math, science, and other subjects, until I got my bachelor's and went on to study English at university, where I've been for more than 3 years now.
 ## While studying at university, and even before that, I was introduced to trading, so I spent a lot of time learning how to trade and actually being in the markets,
