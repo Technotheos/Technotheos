@@ -1,4 +1,4 @@
-<h1 align="center">Amine Harban</h1>
+<h1 align="center">Technotheos</h1>
 
 <p align="center"><i>I just want to understand technology at a deep level, engineer robust systems, and turn creative ideas into a digital reality.</i></p>
 
