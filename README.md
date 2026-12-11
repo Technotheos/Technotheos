@@ -1,5 +1,15 @@
 <h1 align="center">Technotheos</h1>
 
+## What I work on
+
+- **Backend engineering & system design**: building [InfiniteWorld](link) into a production-ready product
+- **Web application security**: bug hunting, with vulnerabilities found in open web apps
+- **Quantitative market analysis**: statistical study of the Nasdaq 09:30-10:00 opening range across a 1,000-day sample
+- **Deep learning & blockchain**: working knowledge, revisiting when projects need it
+- **Low-level security**: currently learning
+
+**Currently learning:** Go, system design, low-level security
+
 <p align="center"><i>I just want to understand technology at a deep level, engineer robust systems, and turn creative ideas into a digital reality.</i></p>
 
 <p align="center">
