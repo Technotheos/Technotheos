@@ -6,9 +6,7 @@
 - **Web application security**: bug hunting, with vulnerabilities found in open web apps
 - **Quantitative market analysis**: statistical study of the Nasdaq 09:30-10:00 opening range across a 1,000-day sample
 - **Deep learning & blockchain**: working knowledge, revisiting when projects need it
-- **Low-level security**: currently learning
-
-**Currently learning:** Go, system design, low-level security
+- **Low-level security**: interested in eBPF, Networking modules, linux kernel, memory corruption bugs, logic bugs, and race conditions, and trying to find solutions for low level security using new programming languages like rust.
 
 <p align="center"><i>I just want to understand technology at a deep level, engineer robust systems, and turn creative ideas into a digital reality.</i></p>
 
