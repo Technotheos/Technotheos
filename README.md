@@ -1,4 +1,4 @@
-<h1 align="center">Amine Harban · Technotheos</h1>
+<h1 align="center">Technotheos</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
